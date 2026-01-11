@@ -1,0 +1,1 @@
+ALTER TABLE `jobs` ADD `currency` varchar(3) DEFAULT 'HKD';

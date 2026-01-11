@@ -1,0 +1,28 @@
+{
+  "query": "SELECT m.id, m.content, m.createdAt, u.name as senderName\nFROM messages m\nJOIN users u ON m.senderId = u.id\nORDER BY m.createdAt ASC",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT m.id, m.content, m.createdAt, u.name as senderName\nFROM messages m\nJOIN users u ON m.senderId = u.id\nORDER BY m.createdAt ASC",
+  "rows": [
+    {
+      "id": "1",
+      "content": "Hi Sarah, I saw your profile and would like to discuss a project. Are you available for a web development project?",
+      "createdAt": "2026-01-05 02:22:08",
+      "senderName": "Jerry Lee"
+    },
+    {
+      "id": "2",
+      "content": "Hi Jerry! Thank you for reaching out. Yes, I am available and would love to hear more about your project. What kind of web application are you looking to build?",
+      "createdAt": "2026-01-05 03:22:14",
+      "senderName": "Sarah Chen"
+    },
+    {
+      "id": "3",
+      "content": "Great! I need an e-commerce platform with payment integration. Can we schedule a call to discuss the details?",
+      "createdAt": "2026-01-05 03:52:19",
+      "senderName": "Jerry Lee"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcontent\tcreatedAt\tsenderName\n1\tHi Sarah, I saw your profile and would like to discuss a project. Are you available for a web development project?\t2026-01-05 02:22:08\tJerry Lee\n2\tHi Jerry! Thank you for reaching out. Yes, I am available and would love to hear more about your project. What kind of web application are you looking to build?\t2026-01-05 03:22:14\tSarah Chen\n3\tGreat! I need an e-commerce platform with payment integration. Can we schedule a call to discuss the details?\t2026-01-05 03:52:19\tJerry Lee\n",
+  "stderr": "",
+  "execution_time_ms": 57
+}

@@ -1,0 +1,34 @@
+{
+  "query": "SELECT \n  'Test Clients' as category, COUNT(*) as count FROM users WHERE userType = 'client' AND email LIKE '%@test.freelancehk.com'\nUNION ALL\nSELECT 'Test Freelancers', COUNT(*) FROM users WHERE userType = 'freelancer' AND email LIKE '%@test.freelancehk.com'\nUNION ALL\nSELECT 'Total Freelancer Profiles', COUNT(*) FROM freelancer_profiles\nUNION ALL\nSELECT 'Total Jobs', COUNT(*) FROM jobs\nUNION ALL\nSELECT 'Open Jobs', COUNT(*) FROM jobs WHERE status = 'open'\nUNION ALL\nSELECT 'Total Skills', COUNT(*) FROM skills;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT \n  'Test Clients' as category, COUNT(*) as count FROM users WHERE userType = 'client' AND email LIKE '%@test.freelancehk.com'\nUNION ALL\nSELECT 'Test Freelancers', COUNT(*) FROM users WHERE userType = 'freelancer' AND email LIKE '%@test.freelancehk.com'\nUNION ALL\nSELECT 'Total Freelancer Profiles', COUNT(*) FROM freelancer_profiles\nUNION ALL\nSELECT 'Total Jobs', COUNT(*) FROM jobs\nUNION ALL\nSELECT 'Open Jobs', COUNT(*) FROM jobs WHERE status = 'open'\nUNION ALL\nSELECT 'Total Skills', COUNT(*) FROM skills;",
+  "rows": [
+    {
+      "category": "Total Freelancer Profiles",
+      "count": "23"
+    },
+    {
+      "category": "Test Clients",
+      "count": "10"
+    },
+    {
+      "category": "Test Freelancers",
+      "count": "20"
+    },
+    {
+      "category": "Open Jobs",
+      "count": "82"
+    },
+    {
+      "category": "Total Jobs",
+      "count": "102"
+    },
+    {
+      "category": "Total Skills",
+      "count": "107"
+    }
+  ],
+  "messages": [],
+  "stdout": "category\tcount\nTotal Freelancer Profiles\t23\nTest Clients\t10\nTest Freelancers\t20\nOpen Jobs\t82\nTotal Jobs\t102\nTotal Skills\t107\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

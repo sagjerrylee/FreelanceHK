@@ -1,0 +1,74 @@
+{
+  "query": "SELECT category, COUNT(*) as job_count FROM jobs GROUP BY category ORDER BY job_count DESC LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT category, COUNT(*) as job_count FROM jobs GROUP BY category ORDER BY job_count DESC LIMIT 20;",
+  "rows": [
+    {
+      "category": "driving-transport",
+      "job_count": "12"
+    },
+    {
+      "category": "education-training",
+      "job_count": "9"
+    },
+    {
+      "category": "technology-it",
+      "job_count": "9"
+    },
+    {
+      "category": "ecommerce-product",
+      "job_count": "8"
+    },
+    {
+      "category": "writing-translation",
+      "job_count": "8"
+    },
+    {
+      "category": "legal-compliance",
+      "job_count": "7"
+    },
+    {
+      "category": "engineering-architecture",
+      "job_count": "6"
+    },
+    {
+      "category": "events-hospitality",
+      "job_count": "6"
+    },
+    {
+      "category": "data-ai-automation",
+      "job_count": "6"
+    },
+    {
+      "category": "business-finance-consulting",
+      "job_count": "5"
+    },
+    {
+      "category": "media-communications",
+      "job_count": "5"
+    },
+    {
+      "category": "healthcare-life-sciences",
+      "job_count": "5"
+    },
+    {
+      "category": "design-creative",
+      "job_count": "5"
+    },
+    {
+      "category": "marketing-sales",
+      "job_count": "5"
+    },
+    {
+      "category": "administrative-support",
+      "job_count": "5"
+    },
+    {
+      "category": "",
+      "job_count": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "category\tjob_count\ndriving-transport\t12\neducation-training\t9\ntechnology-it\t9\necommerce-product\t8\nwriting-translation\t8\nlegal-compliance\t7\nengineering-architecture\t6\nevents-hospitality\t6\ndata-ai-automation\t6\nbusiness-finance-consulting\t5\nmedia-communications\t5\nhealthcare-life-sciences\t5\ndesign-creative\t5\nmarketing-sales\t5\nadministrative-support\t5\n\t1\n",
+  "stderr": "",
+  "execution_time_ms": 75
+}

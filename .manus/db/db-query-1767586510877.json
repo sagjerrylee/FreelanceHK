@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, name, email, userType FROM users",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT id, name, email, userType FROM users",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Jerry Lee",
+      "email": "sagjerrylee@gmail.com",
+      "userType": "freelancer"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\temail\tuserType\n1\tJerry Lee\tsagjerrylee@gmail.com\tfreelancer\n",
+  "stderr": "",
+  "execution_time_ms": 54
+}

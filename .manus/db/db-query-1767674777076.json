@@ -1,0 +1,55 @@
+{
+  "query": "SELECT * FROM freelancer_profiles LIMIT 3;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT * FROM freelancer_profiles LIMIT 3;",
+  "rows": [
+    {
+      "id": "1",
+      "userId": "1",
+      "title": "Part time teacher",
+      "introduction": "10 years expensive in teaching maths at primary school",
+      "experience": "10 years expensive in teaching maths at primary school",
+      "hourlyRate": "201.00",
+      "location": "Hong Kong",
+      "availability": "available",
+      "portfolioUrl": "NULL",
+      "createdAt": "2026-01-02 05:19:33",
+      "updatedAt": "2026-01-05 07:57:07",
+      "profilePicture": "https://d2xsxph8kpxj0f.cloudfront.net/310519663192986728/mxm7MKHPQZbvsEPkopMexk/profile-pictures/1-j99fa78k.jpeg",
+      "preferredJobCategories": "NULL"
+    },
+    {
+      "id": "30001",
+      "userId": "510333",
+      "title": "Full Stack Developer",
+      "introduction": "Experienced developer specializing in React and Node.js",
+      "experience": "5 years of professional experience building web applications",
+      "hourlyRate": "150.00",
+      "location": "Hong Kong",
+      "availability": "available",
+      "portfolioUrl": "NULL",
+      "createdAt": "2026-01-05 04:21:54",
+      "updatedAt": "2026-01-05 04:21:54",
+      "profilePicture": "NULL",
+      "preferredJobCategories": "NULL"
+    },
+    {
+      "id": "30002",
+      "userId": "510846",
+      "title": "Part time teacher",
+      "introduction": "I teach maths",
+      "experience": "I teach maths",
+      "hourlyRate": "NULL",
+      "location": "Hong Kong",
+      "availability": "available",
+      "portfolioUrl": "NULL",
+      "createdAt": "2026-01-05 04:30:24",
+      "updatedAt": "2026-01-05 04:30:24",
+      "profilePicture": "NULL",
+      "preferredJobCategories": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tuserId\ttitle\tintroduction\texperience\thourlyRate\tlocation\tavailability\tportfolioUrl\tcreatedAt\tupdatedAt\tprofilePicture\tpreferredJobCategories\n1\t1\tPart time teacher\t10 years expensive in teaching maths at primary school\t10 years expensive in teaching maths at primary school\t201.00\tHong Kong\tavailable\tNULL\t2026-01-02 05:19:33\t2026-01-05 07:57:07\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663192986728/mxm7MKHPQZbvsEPkopMexk/profile-pictures/1-j99fa78k.jpeg\tNULL\n30001\t510333\tFull Stack Developer\tExperienced developer specializing in React and Node.js\t5 years of professional experience building web applications\t150.00\tHong Kong\tavailable\tNULL\t2026-01-05 04:21:54\t2026-01-05 04:21:54\tNULL\tNULL\n30002\t510846\tPart time teacher\tI teach maths\tI teach maths\tNULL\tHong Kong\tavailable\tNULL\t2026-01-05 04:30:24\t2026-01-05 04:30:24\tNULL\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 63
+}

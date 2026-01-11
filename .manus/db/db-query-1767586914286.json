@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO freelancer_profiles (userId, title, introduction, experience, hourlyRate, location, availability, createdAt, updatedAt)\nSELECT id, 'Full Stack Developer', 'Experienced developer specializing in React and Node.js', '5 years of professional experience building web applications', 150.00, 'Hong Kong', 'available', NOW(), NOW()\nFROM users WHERE name = 'Sarah Chen'",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute INSERT INTO freelancer_profiles (userId, title, introduction, experience, hourlyRate, location, availability, createdAt, updatedAt)\nSELECT id, 'Full Stack Developer', 'Experienced developer specializing in React and Node.js', '5 years of professional experience building web applications', 150.00, 'Hong Kong', 'available', NOW(), NOW()\nFROM users WHERE name = 'Sarah Chen'",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 191
+}

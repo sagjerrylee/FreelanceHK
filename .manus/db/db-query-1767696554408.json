@@ -1,0 +1,138 @@
+{
+  "query": "SELECT \n  category,\n  COUNT(*) as job_count,\n  ROUND(AVG(CAST(budgetMin AS DECIMAL(10,2))), 2) as avg_budget_min,\n  ROUND(AVG(CAST(budgetMax AS DECIMAL(10,2))), 2) as avg_budget_max,\n  ROUND((AVG(CAST(budgetMin AS DECIMAL(10,2))) + AVG(CAST(budgetMax AS DECIMAL(10,2)))) / 2, 2) as avg_budget_midpoint,\n  GROUP_CONCAT(DISTINCT currency) as currencies_used\nFROM jobs \nGROUP BY category \nORDER BY job_count DESC;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT \n  category,\n  COUNT(*) as job_count,\n  ROUND(AVG(CAST(budgetMin AS DECIMAL(10,2))), 2) as avg_budget_min,\n  ROUND(AVG(CAST(budgetMax AS DECIMAL(10,2))), 2) as avg_budget_max,\n  ROUND((AVG(CAST(budgetMin AS DECIMAL(10,2))) + AVG(CAST(budgetMax AS DECIMAL(10,2)))) / 2, 2) as avg_budget_midpoint,\n  GROUP_CONCAT(DISTINCT currency) as currencies_used\nFROM jobs \nGROUP BY category \nORDER BY job_count DESC;",
+  "rows": [
+    {
+      "category": "driving-transport",
+      "job_count": "12",
+      "avg_budget_min": "5438.75",
+      "avg_budget_max": "11139.75",
+      "avg_budget_midpoint": "8289.25",
+      "currencies_used": "USD,CNY,HKD"
+    },
+    {
+      "category": "technology-it",
+      "job_count": "9",
+      "avg_budget_min": "34939.89",
+      "avg_budget_max": "60311.56",
+      "avg_budget_midpoint": "47625.72",
+      "currencies_used": "USD,HKD,CNY"
+    },
+    {
+      "category": "education-training",
+      "job_count": "9",
+      "avg_budget_min": "10914.67",
+      "avg_budget_max": "18735.33",
+      "avg_budget_midpoint": "14825.00",
+      "currencies_used": "CNY,HKD,USD"
+    },
+    {
+      "category": "writing-translation",
+      "job_count": "8",
+      "avg_budget_min": "5975.38",
+      "avg_budget_max": "11799.00",
+      "avg_budget_midpoint": "8887.19",
+      "currencies_used": "CNY,HKD,USD"
+    },
+    {
+      "category": "ecommerce-product",
+      "job_count": "8",
+      "avg_budget_min": "13467.88",
+      "avg_budget_max": "22954.63",
+      "avg_budget_midpoint": "18211.25",
+      "currencies_used": "HKD,USD,CNY"
+    },
+    {
+      "category": "legal-compliance",
+      "job_count": "7",
+      "avg_budget_min": "13112.86",
+      "avg_budget_max": "22923.14",
+      "avg_budget_midpoint": "18018.00",
+      "currencies_used": "CNY,HKD,USD"
+    },
+    {
+      "category": "engineering-architecture",
+      "job_count": "6",
+      "avg_budget_min": "12052.67",
+      "avg_budget_max": "20060.33",
+      "avg_budget_midpoint": "16056.50",
+      "currencies_used": "CNY,USD"
+    },
+    {
+      "category": "events-hospitality",
+      "job_count": "6",
+      "avg_budget_min": "11720.33",
+      "avg_budget_max": "19290.50",
+      "avg_budget_midpoint": "15505.42",
+      "currencies_used": "HKD,USD,CNY"
+    },
+    {
+      "category": "data-ai-automation",
+      "job_count": "6",
+      "avg_budget_min": "47059.17",
+      "avg_budget_max": "72389.67",
+      "avg_budget_midpoint": "59724.42",
+      "currencies_used": "HKD,CNY,USD"
+    },
+    {
+      "category": "business-finance-consulting",
+      "job_count": "5",
+      "avg_budget_min": "33688.40",
+      "avg_budget_max": "60888.80",
+      "avg_budget_midpoint": "47288.60",
+      "currencies_used": "CNY,HKD"
+    },
+    {
+      "category": "healthcare-life-sciences",
+      "job_count": "5",
+      "avg_budget_min": "12203.40",
+      "avg_budget_max": "17587.00",
+      "avg_budget_midpoint": "14895.20",
+      "currencies_used": "HKD,CNY,USD"
+    },
+    {
+      "category": "design-creative",
+      "job_count": "5",
+      "avg_budget_min": "10757.20",
+      "avg_budget_max": "25156.80",
+      "avg_budget_midpoint": "17957.00",
+      "currencies_used": "HKD,CNY"
+    },
+    {
+      "category": "marketing-sales",
+      "job_count": "5",
+      "avg_budget_min": "21223.40",
+      "avg_budget_max": "38266.80",
+      "avg_budget_midpoint": "29745.10",
+      "currencies_used": "HKD,CNY"
+    },
+    {
+      "category": "administrative-support",
+      "job_count": "5",
+      "avg_budget_min": "8886.40",
+      "avg_budget_max": "17266.60",
+      "avg_budget_midpoint": "13076.50",
+      "currencies_used": "HKD,USD,CNY"
+    },
+    {
+      "category": "media-communications",
+      "job_count": "5",
+      "avg_budget_min": "10079.60",
+      "avg_budget_max": "21504.00",
+      "avg_budget_midpoint": "15791.80",
+      "currencies_used": "HKD,CNY,USD"
+    },
+    {
+      "category": "",
+      "job_count": "1",
+      "avg_budget_min": "-1.00",
+      "avg_budget_max": "100.00",
+      "avg_budget_midpoint": "49.50",
+      "currencies_used": "HKD"
+    }
+  ],
+  "messages": [],
+  "stdout": "category\tjob_count\tavg_budget_min\tavg_budget_max\tavg_budget_midpoint\tcurrencies_used\ndriving-transport\t12\t5438.75\t11139.75\t8289.25\tUSD,CNY,HKD\ntechnology-it\t9\t34939.89\t60311.56\t47625.72\tUSD,HKD,CNY\neducation-training\t9\t10914.67\t18735.33\t14825.00\tCNY,HKD,USD\nwriting-translation\t8\t5975.38\t11799.00\t8887.19\tCNY,HKD,USD\necommerce-product\t8\t13467.88\t22954.63\t18211.25\tHKD,USD,CNY\nlegal-compliance\t7\t13112.86\t22923.14\t18018.00\tCNY,HKD,USD\nengineering-architecture\t6\t12052.67\t20060.33\t16056.50\tCNY,USD\nevents-hospitality\t6\t11720.33\t19290.50\t15505.42\tHKD,USD,CNY\ndata-ai-automation\t6\t47059.17\t72389.67\t59724.42\tHKD,CNY,USD\nbusiness-finance-consulting\t5\t33688.40\t60888.80\t47288.60\tCNY,HKD\nhealthcare-life-sciences\t5\t12203.40\t17587.00\t14895.20\tHKD,CNY,USD\ndesign-creative\t5\t10757.20\t25156.80\t17957.00\tHKD,CNY\nmarketing-sales\t5\t21223.40\t38266.80\t29745.10\tHKD,CNY\nadministrative-support\t5\t8886.40\t17266.60\t13076.50\tHKD,USD,CNY\nmedia-communications\t5\t10079.60\t21504.00\t15791.80\tHKD,CNY,USD\n\t1\t-1.00\t100.00\t49.50\tHKD\n",
+  "stderr": "",
+  "execution_time_ms": 55
+}

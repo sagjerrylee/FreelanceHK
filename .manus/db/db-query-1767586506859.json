@@ -1,0 +1,9 @@
+{
+  "query": "SELECT c.id, c.participant1Id, c.participant2Id, c.jobId, c.lastMessagePreview, \n       u1.name as participant1Name, u2.name as participant2Name\nFROM conversations c\nLEFT JOIN users u1 ON c.participant1Id = u1.id\nLEFT JOIN users u2 ON c.participant2Id = u2.id",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT c.id, c.participant1Id, c.participant2Id, c.jobId, c.lastMessagePreview, \n       u1.name as participant1Name, u2.name as participant2Name\nFROM conversations c\nLEFT JOIN users u1 ON c.participant1Id = u1.id\nLEFT JOIN users u2 ON c.participant2Id = u2.id",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 48
+}

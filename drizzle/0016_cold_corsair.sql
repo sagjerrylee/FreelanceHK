@@ -1,0 +1,1 @@
+ALTER TABLE `applications` MODIFY COLUMN `status` enum('pending','reviewed','shortlisted','accepted','rejected','withdrawn') DEFAULT 'pending';

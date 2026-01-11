@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE conversations \nSET lastMessagePreview = 'Great! I need an e-commerce platform with payment integration. Can we schedule a call to discuss the details?',\n    lastMessageAt = DATE_SUB(NOW(), INTERVAL 30 MINUTE)\nWHERE id = (SELECT id FROM (SELECT id FROM conversations ORDER BY id DESC LIMIT 1) as subq)",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute UPDATE conversations \nSET lastMessagePreview = 'Great! I need an e-commerce platform with payment integration. Can we schedule a call to discuss the details?',\n    lastMessageAt = DATE_SUB(NOW(), INTERVAL 30 MINUTE)\nWHERE id = (SELECT id FROM (SELECT id FROM conversations ORDER BY id DESC LIMIT 1) as subq)",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 63
+}

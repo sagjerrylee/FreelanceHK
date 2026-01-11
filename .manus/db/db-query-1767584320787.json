@@ -1,0 +1,18 @@
+{
+  "query": "SELECT j.id as jobId, j.title, j.clientId, a.id as appId, a.freelancerId, fp.userId as freelancerUserId FROM jobs j LEFT JOIN applications a ON j.id = a.jobId LEFT JOIN freelancer_profiles fp ON a.freelancerId = fp.id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT j.id as jobId, j.title, j.clientId, a.id as appId, a.freelancerId, fp.userId as freelancerUserId FROM jobs j LEFT JOIN applications a ON j.id = a.jobId LEFT JOIN freelancer_profiles fp ON a.freelancerId = fp.id;",
+  "rows": [
+    {
+      "jobId": "1",
+      "title": "Teacher",
+      "clientId": "1",
+      "appId": "1",
+      "freelancerId": "1",
+      "freelancerUserId": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "jobId\ttitle\tclientId\tappId\tfreelancerId\tfreelancerUserId\n1\tTeacher\t1\t1\t1\t1\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

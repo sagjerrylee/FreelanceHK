@@ -1,0 +1,132 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766033030802,
+      "tag": "0000_watery_lilandra",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1766033157903,
+      "tag": "0001_dazzling_colleen_wing",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1767516196896,
+      "tag": "0002_real_blizzard",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1767535980204,
+      "tag": "0003_sleepy_steel_serpent",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1767537245925,
+      "tag": "0004_flat_shiva",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1767540428511,
+      "tag": "0005_naive_doctor_strange",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1767583734084,
+      "tag": "0006_known_black_bolt",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1767586088352,
+      "tag": "0007_rainy_arachne",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1767587712163,
+      "tag": "0008_friendly_valkyrie",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1767621480303,
+      "tag": "0009_amusing_exiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1767695328010,
+      "tag": "0010_brief_wolfsbane",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1767747000196,
+      "tag": "0011_keen_malcolm_colcord",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "5",
+      "when": 1767747918916,
+      "tag": "0012_loud_dreadnoughts",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "5",
+      "when": 1767762543510,
+      "tag": "0013_strong_hedge_knight",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "5",
+      "when": 1767763253371,
+      "tag": "0014_acoustic_kid_colt",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "5",
+      "when": 1767788922332,
+      "tag": "0015_flawless_makkari",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "5",
+      "when": 1767870073854,
+      "tag": "0016_cold_corsair",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "5",
+      "when": 1767871984177,
+      "tag": "0017_known_omega_red",
+      "breakpoints": true
+    }
+  ]
+}

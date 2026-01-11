@@ -1,0 +1,28 @@
+{
+  "query": "SELECT a.id, a.jobId, a.status, j.title FROM applications a JOIN jobs j ON a.jobId = j.id JOIN freelancer_profiles fp ON a.freelancerId = fp.id WHERE a.status = 'pending' AND fp.userId = 1 LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT a.id, a.jobId, a.status, j.title FROM applications a JOIN jobs j ON a.jobId = j.id JOIN freelancer_profiles fp ON a.freelancerId = fp.id WHERE a.status = 'pending' AND fp.userId = 1 LIMIT 5;",
+  "rows": [
+    {
+      "id": "30001",
+      "jobId": "30001",
+      "status": "pending",
+      "title": "Private Driver"
+    },
+    {
+      "id": "60002",
+      "jobId": "60005",
+      "status": "pending",
+      "title": "Software Engineer - Startup"
+    },
+    {
+      "id": "60001",
+      "jobId": "150004",
+      "status": "pending",
+      "title": "Test Job without Deadline"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tjobId\tstatus\ttitle\n30001\t30001\tpending\tPrivate Driver\n60002\t60005\tpending\tSoftware Engineer - Startup\n60001\t150004\tpending\tTest Job without Deadline\n",
+  "stderr": "",
+  "execution_time_ms": 55
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `jobs` MODIFY COLUMN `status` enum('draft','open','closed','in_progress','completed','cancelled') DEFAULT 'open';

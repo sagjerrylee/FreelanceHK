@@ -1,0 +1,22 @@
+{
+  "query": "SELECT * FROM users;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT * FROM users;",
+  "rows": [
+    {
+      "id": "1",
+      "openId": "44ypsPXMpeJ3R2RicwaGQB",
+      "name": "Jerry Lee",
+      "email": "sagjerrylee@gmail.com",
+      "loginMethod": "google",
+      "role": "admin",
+      "createdAt": "2025-12-18 04:56:35",
+      "updatedAt": "2026-01-05 03:38:17",
+      "lastSignedIn": "2026-01-05 03:38:17",
+      "userType": "client"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\topenId\tname\temail\tloginMethod\trole\tcreatedAt\tupdatedAt\tlastSignedIn\tuserType\n1\t44ypsPXMpeJ3R2RicwaGQB\tJerry Lee\tsagjerrylee@gmail.com\tgoogle\tadmin\t2025-12-18 04:56:35\t2026-01-05 03:38:17\t2026-01-05 03:38:17\tclient\n",
+  "stderr": "",
+  "execution_time_ms": 54
+}

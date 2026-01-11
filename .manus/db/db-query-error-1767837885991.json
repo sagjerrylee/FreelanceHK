@@ -1,0 +1,8 @@
+{
+  "query": "SELECT a.id as application_id, a.job_id, a.status, j.title as job_title, fp.user_id \nFROM applications a \nJOIN jobs j ON a.job_id = j.id \nJOIN freelancer_profiles fp ON a.freelancer_id = fp.id \nWHERE a.status = 'pending' AND fp.user_id = 1 \nLIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute SELECT a.id as application_id, a.job_id, a.status, j.title as job_title, fp.user_id \nFROM applications a \nJOIN jobs j ON a.job_id = j.id \nJOIN freelancer_profiles fp ON a.freelancer_id = fp.id \nWHERE a.status = 'pending' AND fp.user_id = 1 \nLIMIT 5;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'a.job_id' in 'on clause'"
+  ]
+}

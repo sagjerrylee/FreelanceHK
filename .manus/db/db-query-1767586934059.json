@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO messages (conversationId, senderId, content, isRead, createdAt)\nSELECT \n  (SELECT id FROM conversations ORDER BY id DESC LIMIT 1),\n  (SELECT id FROM users WHERE name = 'Sarah Chen'),\n  'Hi Jerry! Thank you for reaching out. Yes, I am available and would love to hear more about your project. What kind of web application are you looking to build?',\n  0,\n  DATE_SUB(NOW(), INTERVAL 1 HOUR)",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 44d17K4ktGbHE1o.ddfb4cde610e --database mxm7MKHPQZbvsEPkopMexk --execute INSERT INTO messages (conversationId, senderId, content, isRead, createdAt)\nSELECT \n  (SELECT id FROM conversations ORDER BY id DESC LIMIT 1),\n  (SELECT id FROM users WHERE name = 'Sarah Chen'),\n  'Hi Jerry! Thank you for reaching out. Yes, I am available and would love to hear more about your project. What kind of web application are you looking to build?',\n  0,\n  DATE_SUB(NOW(), INTERVAL 1 HOUR)",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 60
+}
